@@ -1,3 +1,5 @@
+<img width="2528" height="1696" alt="Gemini_Generated_Image_gnao08gnao08gnao" src="https://github.com/user-attachments/assets/444d0498-db9d-45a7-a9b1-733744924698" />
+
 # 3DS《合金装备：食蛇者 3D》（日版）简体中文化工具链与技术文档（v5 终版）
 
 **简体中文** | [English](README.en.md)
