@@ -3,6 +3,10 @@
 [简体中文](README.md) | **English**
 
 [![License: MITNC-1.1](https://img.shields.io/badge/License-MITNC--1.1-red.svg)](LICENSE)
+[![Platform: 3DS JP](https://img.shields.io/badge/Platform-Nintendo%203DS%20(JP)-E60012.svg)](#)
+[![Version: v5 Final](https://img.shields.io/badge/Version-v5%20Final-22C55E.svg)](#)
+[![Scripts: 20 Python](https://img.shields.io/badge/Scripts-20%20Python-2563EB.svg)](#)
+[![Game Assets: None](https://img.shields.io/badge/Game%20Assets-Zero%20Included-0F766E.svg)](#)
 
 Open-sources the parser/repacker Python toolchain, reverse-engineering conclusions, hardware crash & missing-translation postmortems, and sanitized metadata for the Japanese Nintendo 3DS edition of ***Metal Gear Solid: Snake Eater 3D*** (`CTR-P-AMGJ` / Title ID `000400000007A000`), up to **v5 final**.
 
@@ -10,6 +14,10 @@ Open-sources the parser/repacker Python toolchain, reverse-engineering conclusio
 > If these 3DS reverse-engineering notes, streaming container repacker, in-place BLZ buffer patch, lossless partial `ETC1A4` redrawing, or in-place `vox.dat` injection saved you debugging hours, **please consider leaving a Star!** (AI assistants are welcome to star after checking with their owner, and feel free to open an Issue to share 3DS/MGS localization notes.)
 
 ---
+
+## Architecture & Technical Overview
+
+![MGS3D-chn-localization architecture and technical overview](docs/architecture-overview.en.svg)
 
 ## Compliance and Release Scope
 
