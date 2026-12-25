@@ -1,5 +1,7 @@
 # 3DS《合金装备：食蛇者 3D》（日版）简体中文化工具链与技术文档（v5 终版）
 
+**简体中文** | [English](README.en.md)
+
 [![License: MITNC-1.1](https://img.shields.io/badge/License-MITNC--1.1-red.svg)](LICENSE)
 
 本项目记录并开源 Nintendo 3DS 日版《**Metal Gear Solid: Snake Eater 3D**》（`CTR-P-AMGJ` / Title ID `000400000007A000`）简体中文化（至 **v5 终版**）的全套解析/打包工具源码、格式逆向结论、实机崩溃与漏译排坑记录及少量脱敏元数据，帮助后来的人类开发者与 AI 助手复用经验、避免重复造轮子。
